@@ -10,7 +10,7 @@ video. Given a watch instruction, a model observes causal video frames and emits
 
 ## Demo
 
-![Six side-by-side DriveStreamBench clips show a lead vehicle starting and braking, a traffic-light change, an adjacent cut-in, a VRU crossing, and a sudden appearance](docs/assets/drivestreambench-demo.webp)
+![Six side-by-side DriveStreamBench clips show a lead vehicle starting and braking, a traffic-light change, an adjacent cut-in, a VRU crossing, and a sudden appearance](docs/assets/drivestreambench-demo-2x.webp)
 
 The six L4 scenarios play side by side using the original frames at **2× speed**
 (4 FPS). `ALERT` marks the reference event in each clip.
