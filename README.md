@@ -8,6 +8,12 @@ video. Given a watch instruction, a model observes causal video frames and emits
 
 [arXiv](https://arxiv.org/abs/2611.40972) · [Data](https://github.com/AMAP-ML/DriveStreamBench/releases/tag/v1.0.0) · [Croissant](https://github.com/AMAP-ML/DriveStreamBench/releases/download/v1.0.0/croissant.json)
 
+## Demo
+
+![DriveStreamBench example showing NO REPLY until the lead vehicle starts moving, then ALERT](docs/assets/drivestreambench-demo.webp)
+
+The animation shows the reference alert for a lead-vehicle start example.
+
 ## Install
 
 ```bash
