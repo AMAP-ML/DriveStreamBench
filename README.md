@@ -10,9 +10,10 @@ video. Given a watch instruction, a model observes causal video frames and emits
 
 ## Demo
 
-![DriveStreamBench example showing NO REPLY until the lead vehicle starts moving, then ALERT](docs/assets/drivestreambench-demo.webp)
+![Six side-by-side DriveStreamBench clips show a lead vehicle starting and braking, a traffic-light change, an adjacent cut-in, a VRU crossing, and a sudden appearance](docs/assets/drivestreambench-demo.webp)
 
-The animation shows the reference alert for a lead-vehicle start example.
+The six L4 scenarios play together at **1.5× speed**. `ALERT` marks the reference
+event in each clip. Playback is interpolated to 12 FPS for this preview.
 
 ## Install
 
