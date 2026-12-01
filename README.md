@@ -6,7 +6,7 @@ DriveStreamBench evaluates user-conditioned watch-and-notify in streaming drivin
 video. Given a watch instruction, a model observes causal video frames and emits
 `ALERT` when the specified event occurs, or `NO REPLY` otherwise.
 
-[Data](https://github.com/AMAP-ML/DriveStreamBench/releases/tag/v1.0.0) · [Croissant](https://github.com/AMAP-ML/DriveStreamBench/releases/download/v1.0.0/croissant.json)
+[arXiv](https://arxiv.org/abs/2611.40972) · [Data](https://github.com/AMAP-ML/DriveStreamBench/releases/tag/v1.0.0) · [Croissant](https://github.com/AMAP-ML/DriveStreamBench/releases/download/v1.0.0/croissant.json)
 
 ## Install
 
